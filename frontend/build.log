@@ -1,0 +1,35 @@
+
+> frontend@0.1.0 build
+> next build
+
+▲ Next.js 16.1.6 (Turbopack)
+
+  Creating an optimized production build ...
+
+> Build error occurred
+Error: Turbopack build failed with 1 errors:
+./src/store/useCartStore.js:4:1
+Parsing ecmascript source code failed
+[0m [90m 2 |[39m [36mimport[39m { persist } [36mfrom[39m [32m'zustand/middleware'[39m[33m;[39m
+ [90m 3 |[39m
+[31m[1m>[22m[39m[90m 4 |[39m [36minterface[39m [33mCartItem[39m {
+ [90m   |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m 5 |[39m   id[33m:[39m number[33m;[39m
+ [90m 6 |[39m   name[33m:[39m string[33m;[39m
+ [90m 7 |[39m   price[33m:[39m number[33m;[39m[0m
+
+Expression expected
+
+Import traces:
+  Client Component Browser:
+    ./src/store/useCartStore.js [Client Component Browser]
+    ./src/app/cart/page.tsx [Client Component Browser]
+    ./src/app/cart/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/store/useCartStore.js [Client Component SSR]
+    ./src/app/cart/page.tsx [Client Component SSR]
+    ./src/app/cart/page.tsx [Server Component]
+
+
+    at <unknown> (./src/store/useCartStore.js:4:1)

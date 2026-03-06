@@ -1,0 +1,121 @@
+/Users/chandu/Documents/farmdirect/frontend/src/app/layout.jsx:15:<body className={`${inter.className} min-h-screen bg-gray-50 flex flex-col`}>
+/Users/chandu/Documents/farmdirect/frontend/src/app/farmer/dashboard/page.jsx:48:const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000'}/api/products`, {
+/Users/chandu/Documents/farmdirect/frontend/src/app/farmer/dashboard/page.jsx:52:'Authorization': `Bearer ${token}`
+/Users/chandu/Documents/farmdirect/frontend/src/app/farmer/dashboard/page.jsx:65:alert(`Failed to add product: ${errData.message || 'Unknown error'}`);
+/Users/chandu/Documents/farmdirect/frontend/src/app/farmer/dashboard/page.jsx:92:const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000'}/api/orders/farmer/${user._id}`);
+/Users/chandu/Documents/farmdirect/frontend/src/app/farmer/dashboard/page.jsx:126:const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000'}/api/products/farmer/${user._id}`);
+/Users/chandu/Documents/farmdirect/frontend/src/app/farmer/dashboard/page.jsx:161:const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000'}/api/users/farmer/${user._id}/subscribers`, {
+/Users/chandu/Documents/farmdirect/frontend/src/app/farmer/dashboard/page.jsx:162:headers: { 'Authorization': `Bearer ${token}` }
+/Users/chandu/Documents/farmdirect/frontend/src/app/farmer/dashboard/page.jsx:178:const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000'}/api/orders/${orderId}/accept`, {
+/Users/chandu/Documents/farmdirect/frontend/src/app/farmer/dashboard/page.jsx:199:const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000'}/api/orders/${orderId}/reject`, {
+/Users/chandu/Documents/farmdirect/frontend/src/app/farmer/dashboard/page.jsx:219:{ label: 'Total Sales (This Month)', value: '$1,245.00', color: 'text-farm-green-600', trend: '+12.5%' },
+/Users/chandu/Documents/farmdirect/frontend/src/app/farmer/dashboard/page.jsx:233:<span className={`text-3xl font-extrabold ${s.color}`}>{s.value}</span>
+/Users/chandu/Documents/farmdirect/frontend/src/app/farmer/dashboard/page.jsx:234:<span className={`text-xs font-bold ${s.trend.startsWith('+') ? 'text-green-500' : 'text-gray-400'}`}>{s.trend}</span>
+/Users/chandu/Documents/farmdirect/frontend/src/app/farmer/dashboard/page.jsx:236:<div className={`absolute -right-4 -bottom-4 opacity-5 ${s.color}`}>
+/Users/chandu/Documents/farmdirect/frontend/src/app/farmer/dashboard/page.jsx:249:<div className="absolute bottom-0 w-full bg-farm-green-500 rounded-t-md transition-all duration-500" style={{ height: `${h}%` }}></div>
+/Users/chandu/Documents/farmdirect/frontend/src/app/farmer/dashboard/page.jsx:298:<RefreshCw className={`h-4 w-4 ${isLoadingProducts ? 'animate-spin' : ''}`} />
+/Users/chandu/Documents/farmdirect/frontend/src/app/farmer/dashboard/page.jsx:333:<div className="text-sm text-gray-900">${product.price.toFixed(2)} / {product.unit}</div>
+/Users/chandu/Documents/farmdirect/frontend/src/app/farmer/dashboard/page.jsx:339:<span className={`px-2 inline-flex text-xs leading-5 font-semibold rounded-full ${product.quantity > 0 || product.status === 'available' ? 'bg-green-100 text-green-800' : 'bg-red-100 text-red-800'}`}>
+/Users/chandu/Documents/farmdirect/frontend/src/app/farmer/dashboard/page.jsx:370:<span className="font-bold text-gray-900 cursor-pointer hover:text-farm-green-600" onClick={() => router.push(`/farmer/orders/${order._id}`)}>
+/Users/chandu/Documents/farmdirect/frontend/src/app/farmer/dashboard/page.jsx:373:<span className={`text-xs px-2 py-1 rounded border ${order.status === 'pending' ? 'bg-yellow-50 text-yellow-700 border-yellow-200' : order.status === 'accepted' ? 'bg-green-50 text-green-700 border-green-200' : 'bg-red-50 text-red-700 border-red-200'}`}>
+/Users/chandu/Documents/farmdirect/frontend/src/app/farmer/dashboard/page.jsx:386:<div className="text-lg font-bold text-gray-900">${order.total?.toFixed(2) || '0.00'}</div>
+/Users/chandu/Documents/farmdirect/frontend/src/app/farmer/dashboard/page.jsx:425:className={`w-full flex items-center gap-3 px-4 py-3 rounded-lg font-medium transition ${activeTab === 'overview' ? 'bg-farm-green-600 text-white shadow-md' : 'text-gray-600 hover:bg-white hover:text-gray-900 border border-transparent'}`}
+/Users/chandu/Documents/farmdirect/frontend/src/app/farmer/dashboard/page.jsx:431:className={`w-full flex items-center gap-3 px-4 py-3 rounded-lg font-medium transition ${activeTab === 'products' ? 'bg-farm-green-600 text-white shadow-md' : 'text-gray-600 hover:bg-white hover:text-gray-900 border border-transparent'}`}
+/Users/chandu/Documents/farmdirect/frontend/src/app/farmer/dashboard/page.jsx:437:className={`w-full flex items-center gap-3 px-4 py-3 rounded-lg font-medium transition ${activeTab === 'orders' ? 'bg-farm-green-600 text-white shadow-md' : 'text-gray-600 hover:bg-white hover:text-gray-900 border border-transparent'}`}
+/Users/chandu/Documents/farmdirect/frontend/src/app/farmer/dashboard/page.jsx:448:className={`w-full flex items-center gap-3 px-4 py-3 rounded-lg font-medium transition ${activeTab === 'subscribers' ? 'bg-farm-green-600 text-white shadow-md' : 'text-gray-600 hover:bg-white hover:text-gray-900 border border-transparent'}`}
+/Users/chandu/Documents/farmdirect/frontend/src/app/farmer/dashboard/page.jsx:500:<label className="block text-sm font-medium text-gray-700">Price ($) *</label>
+/Users/chandu/Documents/farmdirect/frontend/src/app/farmer/orders/[id]/page.jsx:31:const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000'}/api/orders/${orderId}`, {
+/Users/chandu/Documents/farmdirect/frontend/src/app/farmer/orders/[id]/page.jsx:32:headers: { 'Authorization': `Bearer ${token}` }
+/Users/chandu/Documents/farmdirect/frontend/src/app/farmer/orders/[id]/page.jsx:51:const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000'}/api/orders/${order._id}/status`, {
+/Users/chandu/Documents/farmdirect/frontend/src/app/farmer/orders/[id]/page.jsx:53:headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer ${token}` },
+/Users/chandu/Documents/farmdirect/frontend/src/app/farmer/orders/[id]/page.jsx:59:alert(`Order marked as ${status}!`);
+/Users/chandu/Documents/farmdirect/frontend/src/app/farmer/orders/[id]/page.jsx:98:<span className={`px-3 py-1.5 rounded-full text-sm font-bold tracking-wide uppercase shadow-sm ${order.status === 'pending' ? 'bg-yellow-400 text-yellow-900' :
+/Users/chandu/Documents/farmdirect/frontend/src/app/farmer/orders/[id]/page.jsx:183:${item.price.toFixed(2)}
+/Users/chandu/Documents/farmdirect/frontend/src/app/farmer/orders/[id]/page.jsx:194:<span>${order.total?.toFixed(2)}</span>
+/Users/chandu/Documents/farmdirect/frontend/src/app/farmer/orders/[id]/page.jsx:198:<span>$0.00</span>
+/Users/chandu/Documents/farmdirect/frontend/src/app/farmer/orders/[id]/page.jsx:202:<span className="text-farm-green-600">${order.total?.toFixed(2)}</span>
+/Users/chandu/Documents/farmdirect/frontend/src/app/farmer/[id]/page.jsx:35:const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000'}/api/users/farmer/${params?.id}`);
+/Users/chandu/Documents/farmdirect/frontend/src/app/farmer/[id]/page.jsx:50:const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000'}/api/products/farmer/${params?.id}`);
+/Users/chandu/Documents/farmdirect/frontend/src/app/farmer/[id]/page.jsx:71:const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000'}/api/users/farmer/${params?.id}/${endpoint}`, {
+/Users/chandu/Documents/farmdirect/frontend/src/app/farmer/[id]/page.jsx:73:headers: { 'Authorization': `Bearer ${token}` }
+/Users/chandu/Documents/farmdirect/frontend/src/app/farmer/[id]/page.jsx:81:alert(errData.message || `Failed to ${endpoint} farmer`);
+/Users/chandu/Documents/farmdirect/frontend/src/app/farmer/[id]/page.jsx:171:className={`flex items-center gap-2 px-6 py-2 rounded-lg font-medium transition shadow-sm mb-4 sm:mb-0 ${isFollowing
+/Users/chandu/Documents/farmdirect/frontend/src/app/farmer/[id]/page.jsx:221:className={`pb-4 px-6 font-medium text-sm transition-colors border-b-2 ${activeTab === 'products' ? 'border-farm-green-600 text-farm-green-600' : 'border-transparent text-gray-500 hover:text-gray-700'}`}
+/Users/chandu/Documents/farmdirect/frontend/src/app/farmer/[id]/page.jsx:227:className={`pb-4 px-6 font-medium text-sm transition-colors border-b-2 ${activeTab === 'reviews' ? 'border-farm-green-600 text-farm-green-600' : 'border-transparent text-gray-500 hover:text-gray-700'}`}
+/Users/chandu/Documents/farmdirect/frontend/src/app/farmer/[id]/page.jsx:255:<div className="text-lg font-bold text-gray-900 mb-4">${Number(product.price).toFixed(2)} <span className="text-sm font-normal text-gray-500">/ {product.unit}</span></div>
+/Users/chandu/Documents/farmdirect/frontend/src/app/farmer/[id]/page.jsx:260:className={`w-full flex items-center justify-center gap-2 py-2 rounded-lg font-medium transition ${Number(product.quantity) === 0
+/Users/chandu/Documents/farmdirect/frontend/src/app/farmer/[id]/page.jsx:300:<Star className={`h-8 w-8 transition ${star <= rating ? 'text-yellow-400 fill-current' : 'text-gray-300'}`} />
+/Users/chandu/Documents/farmdirect/frontend/src/app/farmer/[id]/page.jsx:319:className={`bg-farm-green-600 hover:bg-farm-green-700 text-white px-6 py-2 rounded-lg font-medium transition ${isSubmitting ? 'opacity-70' : ''}`}
+/Users/chandu/Documents/farmdirect/frontend/src/app/farmer/[id]/page.jsx:337:<Star key={star} className={`h-4 w-4 ${star <= review.rating ? 'text-yellow-400 fill-current' : 'text-gray-300'}`} />
+/Users/chandu/Documents/farmdirect/frontend/src/app/marketplace/page.jsx:100:className={`px-4 py-1.5 rounded-full text-sm font-medium whitespace-nowrap transition ${categoryFilter === cat
+/Users/chandu/Documents/farmdirect/frontend/src/app/marketplace/page.jsx:135:<Link href={`/farmer/${product.farmerId}`} className="text-sm text-gray-500 hover:text-farm-green-600 mb-3 flex items-center gap-1 transition">
+/Users/chandu/Documents/farmdirect/frontend/src/app/marketplace/page.jsx:141:${product.price.toFixed(2)} <span className="text-sm font-normal text-gray-500">/ {product.unit}</span>
+/Users/chandu/Documents/farmdirect/frontend/src/app/track-orders/page.jsx:27:const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000'}/api/orders`, {
+/Users/chandu/Documents/farmdirect/frontend/src/app/track-orders/page.jsx:28:headers: { 'Authorization': `Bearer ${token}` }
+/Users/chandu/Documents/farmdirect/frontend/src/app/track-orders/page.jsx:84:<Link href={`/track-orders/${order._id}`} key={order._id} className="block bg-white p-5 rounded-xl shadow-sm border border-gray-100 hover:shadow-md transition">
+/Users/chandu/Documents/farmdirect/frontend/src/app/track-orders/page.jsx:104:{firstItem ? `${firstItem.name} ${order.items.length > 1 ? `+${order.items.length - 1} more` : ''}` : 'Fresh Produce'}
+/Users/chandu/Documents/farmdirect/frontend/src/app/track-orders/page.jsx:107:<span className={`flex-shrink-0 px-3 py-1 rounded-full text-xs font-bold uppercase shadow-sm ${order.status === 'pending' ? 'bg-yellow-100 text-yellow-800 border border-yellow-200' :
+/Users/chandu/Documents/farmdirect/frontend/src/app/track-orders/[id]/page.jsx:31:const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000'}/api/orders/${orderId}`, {
+/Users/chandu/Documents/farmdirect/frontend/src/app/track-orders/[id]/page.jsx:32:headers: { 'Authorization': `Bearer ${token}` }
+/Users/chandu/Documents/farmdirect/frontend/src/app/track-orders/[id]/page.jsx:87:<span className={`px-4 py-2 rounded-full text-sm font-bold tracking-wide uppercase shadow-sm ${order.status === 'pending' ? 'bg-yellow-100 text-yellow-800' :
+/Users/chandu/Documents/farmdirect/frontend/src/app/track-orders/[id]/page.jsx:103:<div className="absolute top-1/2 left-0 h-1 bg-farm-green-500 -z-10 -translate-y-1/2 transition-all duration-500 rounded-full" style={{ width: `${(currentStep - 1) * 33.33}%` }}></div>
+/Users/chandu/Documents/farmdirect/frontend/src/app/track-orders/[id]/page.jsx:108:<div className={`h-12 w-12 rounded-full flex items-center justify-center border-4 ${currentStep >= 1 ? 'bg-farm-green-500 border-farm-green-100 text-white' : 'bg-white border-gray-200 text-gray-400'}`}>
+/Users/chandu/Documents/farmdirect/frontend/src/app/track-orders/[id]/page.jsx:111:<span className={`text-xs font-bold mt-2 ${currentStep >= 1 ? 'text-gray-900' : 'text-gray-400'}`}>Placed</span>
+/Users/chandu/Documents/farmdirect/frontend/src/app/track-orders/[id]/page.jsx:115:<div className={`h-12 w-12 rounded-full flex items-center justify-center border-4 ${currentStep >= 2 ? 'bg-farm-green-500 border-farm-green-100 text-white' : 'bg-white border-gray-200 text-gray-400'}`}>
+/Users/chandu/Documents/farmdirect/frontend/src/app/track-orders/[id]/page.jsx:118:<span className={`text-xs font-bold mt-2 ${currentStep >= 2 ? 'text-gray-900' : 'text-gray-400'}`}>Accepted</span>
+/Users/chandu/Documents/farmdirect/frontend/src/app/track-orders/[id]/page.jsx:122:<div className={`h-12 w-12 rounded-full flex items-center justify-center border-4 ${currentStep >= 3 ? 'bg-farm-green-500 border-farm-green-100 text-white' : 'bg-white border-gray-200 text-gray-400'}`}>
+/Users/chandu/Documents/farmdirect/frontend/src/app/track-orders/[id]/page.jsx:125:<span className={`text-xs font-bold mt-2 ${currentStep >= 3 ? 'text-gray-900' : 'text-gray-400'}`}>On the way</span>
+/Users/chandu/Documents/farmdirect/frontend/src/app/track-orders/[id]/page.jsx:129:<div className={`h-12 w-12 rounded-full flex items-center justify-center border-4 ${currentStep >= 4 ? 'bg-farm-green-500 border-farm-green-100 text-white' : 'bg-white border-gray-200 text-gray-400'}`}>
+/Users/chandu/Documents/farmdirect/frontend/src/app/track-orders/[id]/page.jsx:132:<span className={`text-xs font-bold mt-2 ${currentStep >= 4 ? 'text-gray-900' : 'text-gray-400'}`}>Delivered</span>
+/Users/chandu/Documents/farmdirect/frontend/src/app/track-orders/[id]/page.jsx:180:<span className="font-medium text-gray-900">${item.price.toFixed(2)}</span>
+/Users/chandu/Documents/farmdirect/frontend/src/app/track-orders/[id]/page.jsx:187:<span className="text-xl font-extrabold text-farm-green-600">${order.total?.toFixed(2)}</span>
+/Users/chandu/Documents/farmdirect/frontend/src/app/checkout/page.jsx:139:<span className="font-bold text-gray-900">${(item.price * item.quantity).toFixed(2)}</span>
+/Users/chandu/Documents/farmdirect/frontend/src/app/checkout/page.jsx:149:<span className="font-medium">${subtotal.toFixed(2)}</span>
+/Users/chandu/Documents/farmdirect/frontend/src/app/checkout/page.jsx:153:<span className="font-medium">${tax.toFixed(2)}</span>
+/Users/chandu/Documents/farmdirect/frontend/src/app/checkout/page.jsx:157:<span>${total.toFixed(2)}</span>
+/Users/chandu/Documents/farmdirect/frontend/src/app/checkout/page.jsx:165:className={`w-full flex items-center justify-center gap-2 bg-farm-green-600 hover:bg-farm-green-700 text-white py-4 px-4 rounded-xl font-bold transition shadow-md text-lg ${isProcessing ? 'opacity-70 cursor-not-allowed' : ''}`}
+/Users/chandu/Documents/farmdirect/frontend/src/app/checkout/page.jsx:167:{isProcessing ? 'Processing...' : `Place Order - $${total.toFixed(2)}`}
+/Users/chandu/Documents/farmdirect/frontend/src/app/subscriptions/page.jsx:27:const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000'}/api/users/customer/${user._id}/subscriptions`, {
+/Users/chandu/Documents/farmdirect/frontend/src/app/subscriptions/page.jsx:28:headers: { 'Authorization': `Bearer ${token}` }
+/Users/chandu/Documents/farmdirect/frontend/src/app/subscriptions/page.jsx:96:<Link href={`/farmer/${farmer._id}`} className="w-full flex items-center justify-center gap-2 py-2.5 bg-gray-50 hover:bg-farm-green-50 text-farm-green-700 rounded-lg font-medium transition border border-gray-200 hover:border-farm-green-200">
+/Users/chandu/Documents/farmdirect/frontend/src/app/register/page.jsx:73:const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000'}/api/auth/register`, {
+/Users/chandu/Documents/farmdirect/frontend/src/app/register/page.jsx:156:className={`p-4 border rounded-xl cursor-pointer text-center transition ${formData.role === 'customer' ? 'border-farm-green-500 bg-farm-green-50 ring-2 ring-farm-green-200' : 'border-gray-200 hover:border-gray-300 bg-white'}`}
+/Users/chandu/Documents/farmdirect/frontend/src/app/register/page.jsx:163:className={`p-4 border rounded-xl cursor-pointer text-center transition ${formData.role === 'farmer' ? 'border-farm-green-500 bg-farm-green-50 ring-2 ring-farm-green-200' : 'border-gray-200 hover:border-gray-300 bg-white'}`}
+/Users/chandu/Documents/farmdirect/frontend/src/app/register/page.jsx:191:<span className={`text-sm ${locationStatus.includes('captured') ? 'text-farm-green-600 font-medium' : locationStatus.includes('Failed') ? 'text-red-500' : 'text-gray-500'}`}>
+/Users/chandu/Documents/farmdirect/frontend/src/app/register/page.jsx:205:className={`w-full flex justify-center py-3 px-4 border border-transparent rounded-md shadow-sm text-sm font-medium text-white bg-farm-green-600 hover:bg-farm-green-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-farm-green-500 transition ${isLoading ? 'opacity-70 cursor-not-allowed' : ''}`}
+/Users/chandu/Documents/farmdirect/frontend/src/app/register/page.jsx:207:{isLoading ? 'Creating account...' : `Create ${formData.role === 'farmer' ? 'Farmer' : 'Customer'} Account`}
+/Users/chandu/Documents/farmdirect/frontend/src/app/profile/page.jsx:30:const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000'}/api/auth/switch-role`, {
+/Users/chandu/Documents/farmdirect/frontend/src/app/profile/page.jsx:34:'Authorization': `Bearer ${useAuthStore.getState().token}`
+/Users/chandu/Documents/farmdirect/frontend/src/app/profile/page.jsx:42:alert(`Successfully switched to ${targetRole} account!`);
+/Users/chandu/Documents/farmdirect/frontend/src/app/profile/page.jsx:46:alert(`Failed to switch role: ${err.message}`);
+/Users/chandu/Documents/farmdirect/frontend/src/app/profile/page.jsx:101:const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000'}/api/auth/profile/${user._id}`, {
+/Users/chandu/Documents/farmdirect/frontend/src/app/profile/page.jsx:205:value={formData.location?.coordinates?.[0] !== 0 ? `${formData.location.coordinates[1].toFixed(4)}, ${formData.location.coordinates[0].toFixed(4)}` : 'Not Set'}
+/Users/chandu/Documents/farmdirect/frontend/src/app/profile/page.jsx:332:<Repeat className={`h-5 w-5 ${isSwitchingRole ? 'animate-spin' : ''}`} />
+/Users/chandu/Documents/farmdirect/frontend/src/app/profile/page.jsx:333:{isSwitchingRole ? 'Switching...' : `Switch to ${user.role === 'farmer' ? 'Customer' : 'Farmer'}`}
+/Users/chandu/Documents/farmdirect/frontend/src/app/cart/page.jsx:54:<div className="font-bold text-gray-900">${item.price.toFixed(2)} / {item.unit}</div>
+/Users/chandu/Documents/farmdirect/frontend/src/app/cart/page.jsx:77:${(item.price * item.quantity).toFixed(2)}
+/Users/chandu/Documents/farmdirect/frontend/src/app/cart/page.jsx:99:<span className="font-medium">${total.toFixed(2)}</span>
+/Users/chandu/Documents/farmdirect/frontend/src/app/cart/page.jsx:103:<span className="font-medium">${tax.toFixed(2)}</span>
+/Users/chandu/Documents/farmdirect/frontend/src/app/cart/page.jsx:107:<span>${orderTotal.toFixed(2)}</span>
+/Users/chandu/Documents/farmdirect/frontend/src/app/login/page.jsx:22:const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000'}/api/auth/login`, {
+/Users/chandu/Documents/farmdirect/frontend/src/app/login/page.jsx:128:className={`w-full flex justify-center py-2.5 px-4 border border-transparent rounded-md shadow-sm text-sm font-medium text-white bg-farm-green-600 hover:bg-farm-green-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-farm-green-500 transition ${isLoading ? 'opacity-70 cursor-not-allowed' : ''}`}
+/Users/chandu/Documents/farmdirect/frontend/src/components/NearestFarmersSidebar.jsx:35:const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000'}/api/auth/nearest-farmers?lat=${latitude}&lng=${longitude}&radius=50`);
+/Users/chandu/Documents/farmdirect/frontend/src/components/NearestFarmersSidebar.jsx:75:<div className={`fixed inset-y-0 right-0 w-full md:w-96 bg-gray-50 shadow-2xl z-50 transform transition-transform duration-300 ease-in-out flex flex-col ${isOpen ? 'translate-x-0' : 'translate-x-full'}`}>
+/Users/chandu/Documents/farmdirect/frontend/src/components/NearestFarmersSidebar.jsx:131:href={`/farmer/${farmer._id}`}
+/Users/chandu/Documents/farmdirect/frontend/src/components/Navbar.jsx:40:const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000'}/api/notifications`, {
+/Users/chandu/Documents/farmdirect/frontend/src/components/Navbar.jsx:41:headers: { 'Authorization': `Bearer ${token}` }
+/Users/chandu/Documents/farmdirect/frontend/src/components/Navbar.jsx:54:await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000'}/api/notifications/${id}/read`, {
+/Users/chandu/Documents/farmdirect/frontend/src/components/Navbar.jsx:56:headers: { 'Authorization': `Bearer ${token}` }
+/Users/chandu/Documents/farmdirect/frontend/src/components/Navbar.jsx:83:const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000'}/api/auth/search?q=${searchQuery}&role=${targetRole}`);
+/Users/chandu/Documents/farmdirect/frontend/src/components/Navbar.jsx:133:href={result.role === 'farmer' ? `/farmer/${result._id}` : '#'}
+/Users/chandu/Documents/farmdirect/frontend/src/components/Navbar.jsx:135:className={`block px-4 py-3 hover:bg-gray-50 transition ${result.role !== 'farmer' && role === 'customer' ? 'cursor-default pointer-events-none' : ''}`}
+/Users/chandu/Documents/farmdirect/frontend/src/components/Navbar.jsx:141:<div className={`p-2 rounded-full flex-shrink-0 ${result.role === 'farmer' ? 'bg-farm-green-100 text-farm-green-600' : 'bg-blue-100 text-blue-600'}`}>
+/Users/chandu/Documents/farmdirect/frontend/src/components/Navbar.jsx:148:<span className={`uppercase font-semibold text-[10px] tracking-wider px-1.5 py-0.5 rounded ${result.role === 'farmer' ? 'bg-farm-green-100 text-farm-green-700' : 'bg-gray-100 text-gray-600'}`}>
+/Users/chandu/Documents/farmdirect/frontend/src/components/Navbar.jsx:173:<Link href="/" className={`${pathname === '/' ? 'text-farm-green-100 font-medium' : 'text-gray-200 hover:text-white transition'}`}>
+/Users/chandu/Documents/farmdirect/frontend/src/components/Navbar.jsx:191:<Link href="/marketplace" className={`${pathname === '/marketplace' ? 'text-farm-green-100 font-medium' : 'text-gray-200 hover:text-white transition'}`}>
+/Users/chandu/Documents/farmdirect/frontend/src/components/Navbar.jsx:194:<Link href="/subscriptions" className={`${pathname === '/subscriptions' ? 'text-farm-green-100 font-medium' : 'text-gray-200 hover:text-white transition'}`}>
+/Users/chandu/Documents/farmdirect/frontend/src/components/Navbar.jsx:197:<Link href="/track-orders" className={`${pathname === '/track-orders' ? 'text-farm-green-100 font-medium' : 'text-gray-200 hover:text-white transition'}`}>
+/Users/chandu/Documents/farmdirect/frontend/src/components/Navbar.jsx:202:<Link href="/farmer/dashboard" className={`${pathname === '/farmer/dashboard' ? 'text-farm-green-100 font-medium' : 'text-gray-200 hover:text-white transition'}`}>
+/Users/chandu/Documents/farmdirect/frontend/src/components/Navbar.jsx:232:className={`p-4 hover:bg-gray-50 transition cursor-pointer ${!notification.read ? 'bg-blue-50/30' : ''}`}
+/Users/chandu/Documents/farmdirect/frontend/src/components/Navbar.jsx:236:router.push(`/farmer/${notification.farmerId}`);
+/Users/chandu/Documents/farmdirect/frontend/src/components/Navbar.jsx:246:<p className={`text-sm ${!notification.read ? 'text-gray-900 font-semibold' : 'text-gray-600'}`}>
