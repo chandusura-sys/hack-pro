@@ -5,6 +5,7 @@ import { useRouter } from 'next/navigation';
 import { useAuthStore } from '../../store/useAuthStore';
 import { Clock, Package, MapPin, ChevronRight, Truck, User } from 'lucide-react';
 import Link from 'next/link';
+import { apiFetch } from '@/lib/api';
 
 export default function TrackOrdersPage() {
     const router = useRouter();
@@ -24,7 +25,7 @@ export default function TrackOrdersPage() {
     const fetchOrders = async () => {
         setIsLoading(true);
         try {
-            const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5005'}/api/orders`, {
+            const res = await apiFetch(`/api/orders`, {
                 headers: { 'Authorization': `Bearer ${token}` }
             });
             if (res.ok) {

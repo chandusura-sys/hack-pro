@@ -7,6 +7,7 @@ import io from 'socket.io-client';
 import { CheckCircle, Clock, MapPin, Package, Truck, Phone, ArrowLeft, Navigation } from 'lucide-react';
 import dynamic from 'next/dynamic';
 import Link from 'next/link';
+import { apiFetch } from '@/lib/api';
 
 // Dummy Map Component if we don't have Leaflet ready immediately
 const MapViewer = () => (
@@ -35,7 +36,7 @@ export default function TrackOrder() {
 
     const fetchOrderDetails = useCallback(async () => {
         try {
-            const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5005'}/api/orders/${params.id}`, {
+            const res = await apiFetch(`/api/orders/${params.id}`, {
                 headers: {
                     'Authorization': `Bearer ${token}`
                 }
@@ -63,7 +64,7 @@ export default function TrackOrder() {
         if (!process.env.NEXT_PUBLIC_API_URL || !order) return;
 
         // Initialize Socket.IO connection
-        const newSocket = io(process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5005', {
+        const newSocket = io(process.env.NEXT_PUBLIC_API_URL, {
             transports: ['websocket', 'polling']
         });
 

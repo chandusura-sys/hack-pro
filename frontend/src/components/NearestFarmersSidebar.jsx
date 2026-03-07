@@ -3,6 +3,7 @@
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { X, MapPin, Navigation, Store } from 'lucide-react';
+import { apiFetch } from '@/lib/api';
 
 export default function NearestFarmersSidebar({ isOpen, onClose }) {
     const [farmers, setFarmers] = useState([]);
@@ -32,7 +33,7 @@ export default function NearestFarmersSidebar({ isOpen, onClose }) {
                 setLocationStatus("Searching nearby farmers...");
 
                 try {
-                    const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000'}/api/auth/nearest-farmers?lat=${latitude}&lng=${longitude}&radius=50`);
+                    const res = await apiFetch(`/api/auth/nearest-farmers?lat=${latitude}&lng=${longitude}&radius=50`);
                     if (!res.ok) {
                         throw new Error('Failed to fetch nearest farmers');
                     }

@@ -6,6 +6,7 @@ import { Leaf, Search, User, Store, LogOut, MapPin, Bell } from 'lucide-react';
 import { usePathname, useRouter } from 'next/navigation';
 import { useAuthStore } from '../store/useAuthStore';
 import NearestFarmersSidebar from './NearestFarmersSidebar';
+import { apiFetch } from '@/lib/api';
 
 export default function Navbar() {
     const pathname = usePathname();
@@ -37,7 +38,7 @@ export default function Navbar() {
 
     const fetchNotifications = async () => {
         try {
-            const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000'}/api/notifications`, {
+            const res = await apiFetch(`/api/notifications`, {
                 headers: { 'Authorization': `Bearer ${token}` }
             });
             if (res.ok) {
@@ -51,7 +52,7 @@ export default function Navbar() {
 
     const markAsRead = async (id) => {
         try {
-            await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000'}/api/notifications/${id}/read`, {
+            await apiFetch(`/api/notifications/${id}/read`, {
                 method: 'PUT',
                 headers: { 'Authorization': `Bearer ${token}` }
             });
@@ -80,7 +81,7 @@ export default function Navbar() {
                 try {
                     // Search for opposite role - farmers search for customers, customers search for farmers
                     const targetRole = role === 'farmer' ? 'customer' : 'farmer';
-                    const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000'}/api/auth/search?q=${searchQuery}&role=${targetRole}`);
+                    const res = await apiFetch(`/api/auth/search?q=${searchQuery}&role=${targetRole}`);
                     if (res.ok) {
                         const data = await res.json();
                         setSearchResults(data);

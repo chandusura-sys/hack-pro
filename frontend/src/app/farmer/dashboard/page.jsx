@@ -17,6 +17,7 @@ import {
     Users
 } from 'lucide-react';
 import { useAuthStore } from '../../../store/useAuthStore';
+import { apiFetch } from '@/lib/api';
 
 export default function FarmerDashboard() {
     const router = useRouter();
@@ -45,7 +46,7 @@ export default function FarmerDashboard() {
                 badges: newProduct.badges ? newProduct.badges.split(',').map(b => b.trim()) : []
             };
 
-            const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000'}/api/products`, {
+            const res = await apiFetch(`/api/products`, {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json',
@@ -89,7 +90,7 @@ export default function FarmerDashboard() {
     const fetchOrders = async () => {
         setIsLoadingOrders(true);
         try {
-            const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000'}/api/orders/farmer/${user._id}`);
+            const res = await apiFetch(`/api/orders/farmer/${user._id}`);
             if (res.ok) {
                 const data = await res.json();
                 setOrders(data || []);
@@ -123,7 +124,7 @@ export default function FarmerDashboard() {
     const fetchProducts = async () => {
         setIsLoadingProducts(true);
         try {
-            const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000'}/api/products/farmer/${user._id}`);
+            const res = await apiFetch(`/api/products/farmer/${user._id}`);
             if (res.ok) {
                 const data = await res.json();
                 setProducts(data || []);
@@ -158,7 +159,7 @@ export default function FarmerDashboard() {
     const fetchSubscribers = async () => {
         setIsLoadingSubscribers(true);
         try {
-            const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000'}/api/users/farmer/${user._id}/subscribers`, {
+            const res = await apiFetch(`/api/users/farmer/${user._id}/subscribers`, {
                 headers: { 'Authorization': `Bearer ${token}` }
             });
             if (res.ok) {
@@ -175,7 +176,7 @@ export default function FarmerDashboard() {
     // Handle accept order
     const handleAcceptOrder = async (orderId) => {
         try {
-            const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000'}/api/orders/${orderId}/accept`, {
+            const res = await apiFetch(`/api/orders/${orderId}/accept`, {
                 method: 'PUT',
                 headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer ${token}` },
                 body: JSON.stringify({ status: 'accepted' })
@@ -196,7 +197,7 @@ export default function FarmerDashboard() {
     // Handle reject order
     const handleRejectOrder = async (orderId) => {
         try {
-            const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000'}/api/orders/${orderId}/reject`, {
+            const res = await apiFetch(`/api/orders/${orderId}/reject`, {
                 method: 'PUT',
                 headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer ${token}` },
                 body: JSON.stringify({ status: 'rejected' })

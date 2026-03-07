@@ -5,6 +5,7 @@ import { useRouter, useParams } from 'next/navigation';
 import { useAuthStore } from '../../../../store/useAuthStore';
 import { ArrowLeft, Clock, MapPin, Phone, User, Package, CheckCircle, XCircle } from 'lucide-react';
 import Link from 'next/link';
+import { apiFetch } from '@/lib/api';
 
 export default function FarmerOrderDetailPage() {
     const router = useRouter();
@@ -28,7 +29,7 @@ export default function FarmerOrderDetailPage() {
     const fetchOrderDetails = async () => {
         setIsLoading(true);
         try {
-            const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000'}/api/orders/${orderId}`, {
+            const res = await apiFetch(`/api/orders/${orderId}`, {
                 headers: { 'Authorization': `Bearer ${token}` }
             });
             if (res.ok) {
@@ -48,7 +49,7 @@ export default function FarmerOrderDetailPage() {
 
     const handleUpdateStatus = async (status) => {
         try {
-            const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000'}/api/orders/${order._id}/status`, {
+            const res = await apiFetch(`/api/orders/${order._id}/status`, {
                 method: 'PUT',
                 headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer ${token}` },
                 body: JSON.stringify({ status })

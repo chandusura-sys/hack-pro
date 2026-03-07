@@ -6,6 +6,7 @@ import { Trash2, Plus, Minus, ArrowRight, ShoppingBag } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { useAuthStore } from '../../store/useAuthStore';
+import { apiFetch } from '@/lib/api';
 
 export default function CartPage() {
     const [mounted, setMounted] = useState(false);
@@ -54,7 +55,7 @@ export default function CartPage() {
                 price: item.price
             }));
 
-            const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5005'}/api/orders`, {
+            const res = await apiFetch(`/api/orders`, {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json',

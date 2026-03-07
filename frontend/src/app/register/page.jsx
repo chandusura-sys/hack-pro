@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { useRouter, useSearchParams } from 'next/navigation';
 import { Leaf, MapPin } from 'lucide-react';
 import { useAuthStore } from '../../store/useAuthStore';
+import { apiFetch } from '@/lib/api';
 
 function RegisterForm() {
     const router = useRouter();
@@ -70,7 +71,7 @@ function RegisterForm() {
         }
 
         try {
-            const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000'}/api/auth/register`, {
+            const res = await apiFetch(`/api/auth/register`, {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
                 body: JSON.stringify(formData)

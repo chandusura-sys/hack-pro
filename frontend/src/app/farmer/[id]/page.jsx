@@ -6,6 +6,7 @@ import { MapPin, Star, ShoppingCart, MessageSquare, CheckCircle, UserPlus, UserM
 import Link from 'next/link';
 import { useAuthStore } from '../../../store/useAuthStore';
 import { useParams } from 'next/navigation';
+import { apiFetch } from '@/lib/api';
 
 export default function FarmerProfile() {
     const params = useParams();
@@ -32,7 +33,7 @@ export default function FarmerProfile() {
 
     const fetchFarmerProfile = async () => {
         try {
-            const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000'}/api/users/farmer/${params?.id}`);
+            const res = await apiFetch(`/api/users/farmer/${params?.id}`);
             if (res.ok) {
                 const data = await res.json();
                 setFarmer(data);
@@ -47,7 +48,7 @@ export default function FarmerProfile() {
 
     const fetchFarmerProducts = async () => {
         try {
-            const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000'}/api/products/farmer/${params?.id}`);
+            const res = await apiFetch(`/api/products/farmer/${params?.id}`);
             if (res.ok) {
                 const data = await res.json();
                 setProducts(data);
@@ -68,7 +69,7 @@ export default function FarmerProfile() {
         setFollowLoading(true);
         try {
             const endpoint = isFollowing ? 'unfollow' : 'follow';
-            const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000'}/api/users/farmer/${params?.id}/${endpoint}`, {
+            const res = await apiFetch(`/api/users/farmer/${params?.id}/${endpoint}`, {
                 method: 'POST',
                 headers: { 'Authorization': `Bearer ${token}` }
             });

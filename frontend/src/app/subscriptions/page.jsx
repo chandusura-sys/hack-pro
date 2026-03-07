@@ -5,6 +5,7 @@ import { useRouter } from 'next/navigation';
 import { useAuthStore } from '../../store/useAuthStore';
 import { MapPin, Star, ChevronRight, User } from 'lucide-react';
 import Link from 'next/link';
+import { apiFetch } from '@/lib/api';
 
 export default function SubscriptionsPage() {
     const router = useRouter();
@@ -24,7 +25,7 @@ export default function SubscriptionsPage() {
     const fetchSubscriptions = async () => {
         setIsLoading(true);
         try {
-            const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000'}/api/users/customer/${user._id}/subscriptions`, {
+            const res = await apiFetch(`/api/users/customer/${user._id}/subscriptions`, {
                 headers: { 'Authorization': `Bearer ${token}` }
             });
             if (res.ok) {

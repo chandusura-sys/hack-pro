@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { User, Mail, Phone, MapPin, Edit2, LogOut, ChevronRight, Navigation, Repeat } from 'lucide-react';
 import { useAuthStore } from '../../store/useAuthStore';
+import { apiFetch } from '@/lib/api';
 
 export default function ProfilePage() {
     const router = useRouter();
@@ -29,7 +30,7 @@ export default function ProfilePage() {
         const targetRole = user.role === 'farmer' ? 'customer' : 'farmer';
 
         try {
-            const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000'}/api/auth/switch-role`, {
+            const res = await apiFetch(`/api/auth/switch-role`, {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json',
@@ -96,7 +97,7 @@ export default function ProfilePage() {
                 const { latitude, longitude } = position.coords;
 
                 try {
-                    const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5005'}/api/users/location`, {
+                    const res = await apiFetch(`/api/users/location`, {
                         method: 'PUT',
                         headers: {
                             'Content-Type': 'application/json',
@@ -162,7 +163,7 @@ export default function ProfilePage() {
         setIsLoading(true);
 
         try {
-            const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000'}/api/auth/profile/${user._id}`, {
+            const res = await apiFetch(`/api/auth/profile/${user._id}`, {
                 method: 'PUT',
                 headers: { 'Content-Type': 'application/json' },
                 body: JSON.stringify(formData)
